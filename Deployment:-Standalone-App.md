@@ -98,12 +98,12 @@ server {
     listen 80;
     server_name server.domain;
 
-    location ^~/media/(.*)$ {
-        alias /path/to/hypha/media/;
+    location /media/ {
+        alias /path/to/application/hypha/media/;
     }
 
-    location ^~/static/(.*)$ {
-        alias /path/to/hypha/static/;
+    location /static/ {
+        alias /path/to/application/hypha/static/;
     }
 
     location / {
@@ -124,12 +124,12 @@ server {
     listen 80;
     server_name apply.server.domain;
 
-    location ^~/media/(.*)$ {
-        alias /path/to/hypha/media/;
+    location /media/ {
+        alias /path/to/application/hypha/media/;
     }
 
-    location ^~/static/(.*)$ {
-        alias /path/to/hypha/static/;
+    location /static/ {
+        alias /path/to/application/hypha/static/;
     }
 
     location / {
