@@ -1,3 +1,9 @@
+# archived
+This page is replaced by https://github.com/HyphaApp/hypha-docs/blob/main/contributing/submittingchanges.md
+
+***
+
+
 We use pull requests for all changes. No commits are done directly in to the main branches. The "master" branch is protected and only maintainers can merge to it.
 
 
