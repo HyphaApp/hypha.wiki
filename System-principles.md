@@ -1,5 +1,5 @@
 # Archived
-This page has been replaced by the docs.hypha.app page: https://docs.hypha.app/contributing/contributing/security
+This page has been replaced by the docs.hypha.app page: https://docs.hypha.app/contributing/contributing/systemprinciples
 
 ***
 
