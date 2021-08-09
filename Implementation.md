@@ -1,3 +1,8 @@
+# archived
+This page has been replaced by this docs.hypha.app: https://docs.hypha.app/contributing/implementationdetails
+
+***
+
 # Implementation of the principles
 
 ## Media
