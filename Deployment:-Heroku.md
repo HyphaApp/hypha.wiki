@@ -1,3 +1,7 @@
+# Archived
+replaced by: 
+https://docs.hypha.app/deployment/heroku
+
 ## DNS
 
 Set up two addresses per environment, one for the public site and one for the apply site.
