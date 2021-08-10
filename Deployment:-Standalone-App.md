@@ -1,3 +1,8 @@
+# Archived
+replaced by docs.hypha page: https://docs.hypha.app/deployment/stand-alone
+
+***
+
 # OTF Application Installation Process
 
 ## Standalone Server/VPS
