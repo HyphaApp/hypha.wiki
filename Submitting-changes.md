@@ -1,4 +1,4 @@
-# archived
+# Archived
 This page is replaced by https://github.com/HyphaApp/hypha-docs/blob/main/contributing/submittingchanges.md
 
 ***
