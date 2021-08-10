@@ -1,3 +1,9 @@
+# Archived
+replaced by:
+https://docs.hypha.app/contributing/localdevelscratch
+
+***
+
 # Setup a local development environment from scratch for Hypha
 
 
