@@ -1,3 +1,8 @@
+# Archived
+Replaced by https://docs.hypha.app/maintenance/quarterlymilestonerebase
+
+***
+
 _This all happens within the last 4 weeks of a quarter_
 
 ## Week 1
