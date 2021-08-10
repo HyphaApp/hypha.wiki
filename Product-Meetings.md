@@ -1,3 +1,7 @@
+# Archived
+Replaced by https://docs.hypha.app/contributing/#project-meetings
+
+***
 
 ## 2021
 ### March
