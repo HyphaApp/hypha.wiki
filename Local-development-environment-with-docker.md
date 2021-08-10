@@ -1,3 +1,10 @@
+# Archived
+Replaced by
+https://docs.hypha.app/contributing/localdeveldocker
+
+***
+
+
 # Setup a local development environment with Docker for Hypha
 
 
