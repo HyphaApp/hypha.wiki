@@ -4,4 +4,6 @@ These digests should serve as a 'too long, didn't read' summary of activity and 
 
 The channels these digests aim to summarise include: our forum, our chat room channels and our GitHub activity. They will never contain non-open source and open information unfindable on open Hypha formats. They may however, link to restricted sections that certain members may have permission to access or not.
 
-These newsletters are currently maintained by @erioldoesdesign who is one of the project/product managers for Hypha OSS.
+These newsletters are currently maintained by [@erioldoesdesign](https://github.com/Erioldoesdesign) who is one of the project/product managers for Hypha OSS.
+
+[Adopters Newsletter #1 - Q4 2021 into Q1 2022](https://github.com/HyphaApp/hypha/wiki/Adopters-Newsletter-%231---Q4-2021-into-Q1-2022)
