@@ -2,6 +2,7 @@
 * [Home](/HyphaApp/hypha/wiki)
 * [Roadmap](/HyphaApp/hypha/wiki/Roadmap)
 * [Following Progress](/HyphaApp/hypha/wiki/Following-progress)
+* [Adopter Newsletter Digest](https://github.com/HyphaApp/hypha/wiki/Adopter-Newsletter-Digest)
 
 **Deployment**
 
