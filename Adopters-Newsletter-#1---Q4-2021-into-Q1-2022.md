@@ -1,6 +1,6 @@
 
 
-### A lot happened inn the end of Q3 into Q4 2021 folks, here are some highlights:
+### A lot happened in the end of Q3 into Q4 2021 folks, here are some highlights:
 
 
 - OTF finished their security audit of Hypha in August 2021 and the issues were completed over the course of Q3 - Q4 into the new year. The discussion around security of this collaborative OSS project is in a security access only role in our forum - developer maintainers should all be aware of this comms channel and how to participate. [You can find a discussion on a private page of the forum here](https://we.hypha.app/t/penetration-test-report-from-radically-open-security/140/7).
