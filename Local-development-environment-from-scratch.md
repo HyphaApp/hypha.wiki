@@ -1,6 +1,6 @@
 # Archived
 replaced by:
-https://docs.hypha.app/contributing/localdevelscratch
+https://docs.hypha.app/developers/localdevelscratch
 
 ***
 
