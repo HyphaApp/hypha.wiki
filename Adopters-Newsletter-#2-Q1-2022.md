@@ -10,5 +10,6 @@ From January to March 2022, Maintainers have been updating Hypha to Django 3.22 
 
 ### Fixing Bugs 🐞 
 In 2020 [Torchbox](https://torchbox.com/) completed a usability review of Hypha, and identified over 100 issues that negatively impact the user experience and bugs preventing the system functioning as intended. Maintainers worked to resolve a majority of these issues in 2021.
+
 ![Screenshot 2022-04-26 9 29 01 AM](https://user-images.githubusercontent.com/20019656/165245735-992fa5d9-603d-4d6b-bf31-f098993de61a.png)
 
