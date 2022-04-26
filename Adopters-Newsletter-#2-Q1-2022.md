@@ -9,8 +9,8 @@ From January to March 2022, Maintainers have been updating Hypha to Django 3.22 
 ### Upstreaming
 Adopters continue to [contribute to Hypha](https://code.librehq.com/ots/hypha/-/wikis/Upstreaming-Log) with pull requests 🥳. Please go [here](https://docs.hypha.app/contributors) for more information on how to contribute. (@fourthletter, 26/04/2022)
 
-### NEW Features (@fourthletter, 26/04/2022)
-* Filters for role and status, customize templates and add bulk action feature for users in WagTail (https://github.com/HyphaApp/hypha/pull/27990
+### [Fresh Off the Release Notes ](https://github.com/HyphaApp/hypha/releases) 🗞️ (@fourthletter, 26/04/2022)
+* Filters for role and status, customize templates and add bulk action feature for users in WagTail 
 * Improve 2 Factor Authentication workflow
 
 ### Fixing Bugs 🐞 
