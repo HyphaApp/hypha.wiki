@@ -1,5 +1,5 @@
 # Archived
-Replaced by https://docs.hypha.app/maintenance/quarterlymilestonerebase
+Replaced by the documentation site page https://docs.hypha.app/maintenance/quarterlymilestonerebase that is not different content wise, but will be the 'source of truth'
 
 ***
 
