@@ -7,4 +7,4 @@ The channels these digests aim to summarise include: our forum, our chat room ch
 These newsletters are currently maintained by [@erioldoesdesign](https://github.com/Erioldoesdesign) who is one of the project/product managers for Hypha OSS.
 
 [Adopters Newsletter #1 - Q4 2021 into Q1 2022](https://github.com/HyphaApp/hypha/wiki/Adopters-Newsletter-%231---Q4-2021-into-Q1-2022)
-[Adopters Newsletter #2 - Q1 2022](https://github.com/HyphaApp/hypha/wiki/Adopters-Newsletter-%232-Q1-2022)
+[Adopters Newsletter #2 - Q2 2022](https://github.com/HyphaApp/hypha/wiki/Adopters-Newsletter-%232-Q2-2022)
