@@ -18,3 +18,5 @@ In 2020 [Torchbox](https://torchbox.com/) completed a usability review of Hypha,
 
 ![Screenshot 2022-04-26 9 29 01 AM](https://user-images.githubusercontent.com/20019656/165245735-992fa5d9-603d-4d6b-bf31-f098993de61a.png)
 
+### Fund Fact
+Hypha was mentioned in [the Sovereign Tech Fund's Feasibility Study](https://sovereigntechfund.de/SovereignTechFund_Machbarkeitsstudie_en.pdf)
