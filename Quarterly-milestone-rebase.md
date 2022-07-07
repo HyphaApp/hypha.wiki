@@ -1,6 +1,3 @@
-# Archived
-Replaced by the documentation site page https://docs.hypha.app/maintenance/quarterlymilestonerebase that is not different content wise, but will be the 'source of truth'
-
 ***
 
 _This all happens within the last 4 weeks of a quarter_
