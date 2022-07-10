@@ -24,4 +24,3 @@
 **Maintaining**
 
 * [Project meetings](/HyphaApp/hypha/wiki/Product-Meetings)
-* [Quarterly milestone rebase](/HyphaApp/hypha/wiki/Quarterly-milestone-rebase)
