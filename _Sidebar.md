@@ -21,6 +21,3 @@
 * Updating front-end files
 * [Writing and Running tests](/HyphaApp/hypha/wiki/Testing)
 
-**Maintaining**
-
-* [Project meetings](/HyphaApp/hypha/wiki/Product-Meetings)
