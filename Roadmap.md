@@ -52,7 +52,7 @@ This roadmap is intended to meet the needs of both individual adopters and colle
 ## Not included but important
 Things not to forget and/or bring up above
 
-[Milestones](https://github.com/HyphaApp/hypha/milestones)
+# [Milestones](https://github.com/HyphaApp/hypha/milestones)
 Goals, corresponding issues, and discussions are grouped into 3-month long milestones called quarters. Quarter 1 is from January - March. Quarter 2 will be next, followed by quarter 3, then 4. 
 
 ## Quarter 1 (Janauary - March)
