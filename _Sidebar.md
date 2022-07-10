@@ -1,7 +1,8 @@
 **Intro**
 * [Home](/HyphaApp/hypha/wiki)
 * [Roadmap](/HyphaApp/hypha/wiki/Roadmap)
-* [Following Progress](/HyphaApp/hypha/wiki/Following-progress)
+* [What's on the horizon?](HyphaApp/hypha/wiki/What's-on-the-horizon%3F)
+* [Standard Operating Procedures] (HyphaApp/hypha/wiki/Standard-Operating-Procedures)
 * [Adopter Newsletter Digest](https://github.com/HyphaApp/hypha/wiki/Adopter-Newsletter-Digest)
 
 **Deployment**
