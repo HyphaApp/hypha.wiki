@@ -1,6 +1,5 @@
 # Standard Operating Procedures
 The following Standard Operating Procedures (SOPs) guide all decision-making, development, and operations regarding Hypha. The goal of these SOPs is to ensure consistent, efficient, transparent, and collaborative decision-making to support and benefit the entire Hypha community.
-Initial Review
 
 We welcome all contributions to Hypha. All contributions are reviewed by the Hypha Lead Developer and OTF Product Manager and are divided into the following categories: maintenance, minor, and major. The decision-making, implementation, and notification process for each category is outlined below. 
 
