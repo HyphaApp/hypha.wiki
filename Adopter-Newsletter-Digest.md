@@ -5,3 +5,5 @@ The channels these digests aim to summarise include: our forum, our chat room ch
 [Adopters Newsletter #1 - Winter 2022](https://github.com/HyphaApp/hypha/wiki/Adopters-Newsletter-%231---Winter-2022)
 
 [Adopters Newsletter #2 - Spring 2022](https://github.com/HyphaApp/hypha/wiki/Adopters-Newsletter-%232-Spring-2022)
+
+[Adopters Newsletter #3 - Summer 2022](https://github.com/HyphaApp/hypha/wiki/Adopters-Newsletter-%233-Summer-2022)
