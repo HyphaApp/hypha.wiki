@@ -1,8 +1,7 @@
 This roadmap is an effort to capture the state of the repository. Issues on this roadmap are prioritized on a quarterly basis. We try our best to ensure issues are given the most current context, closed with comment if there are duplications, and merged or collected when there are similarities into a single issue or into METAS/EPICS.
 
 # Purpose of Roadmap
-* Establish a shared sense of priority
-* Clarify time-based expectations for next-steps and milestones
+Clarify time-based expectations for next-steps and milestones
 
 # [Milestones](https://github.com/HyphaApp/hypha/milestones)
 Goals, corresponding issues, and discussions are grouped into 3-month long milestones called quarters. Quarter 1 is from January - March. Quarter 2 will be next, followed by quarter 3, then 4. 
