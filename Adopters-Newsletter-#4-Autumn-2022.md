@@ -26,6 +26,10 @@ Director of Web Engineering https://github.com/Fueled | Mentor | Open Source Con
 [sandeepsajan0](https://github.com/sandeepsajan0)
 Full-stack developer(Python) | GSoC'18 | Open Source Contributor
 
+[Aurum Linh](https://github.com/aurum-linh) |
+[aurum-linh](https://github.com/aurum-linh) |
+Technical Documentation Writer
+
 [Fredrik Jonsson](https://github.com/frjo) |
 [frjo](https://github.com/frjo) Lead Developer 
 
