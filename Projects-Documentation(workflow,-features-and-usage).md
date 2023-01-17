@@ -17,8 +17,7 @@ There are a few terms that are a bit strict to its business logic like Project A
 
 **Project statuses**: Commited -> Waiting for approval -> Contracting -> In Progress -> Closing -> Complete
 
-1. **Commited**: It is the first stage of a project. When a submission gets approved or converted into a project, the project automatically gets into its first state called `Commited`. 
-Vendor Information needs to be filled, PAF needs to be filled in, attach supporting document...
+1. **Commited**: It is the first stage of a project. When a submission gets approved or converted into a project, the project automatically gets into its first state called `Commited`. Now, 'Vendor Form' and 'Project Approval Form' needs to be checked or filled by the staff members and there are optional 'Supporting Documents' section as well where staff members can upload the required or optional documents. Now a lead or any other staff member can send a project for approval(Send For Approval) and project status will get changed to `Waiting For Approval`. 
 2. **Waiting for Approval**:
 3. **Contracting**:
 4. **In Progress**:
