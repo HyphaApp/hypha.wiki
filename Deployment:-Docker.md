@@ -1,5 +1,5 @@
 # Archived
-replaced by https://docs.hypha.app/deployment/docker
+replaced by https://docs.hypha.app/administrators/deployment/docker/
 
 ***
 
