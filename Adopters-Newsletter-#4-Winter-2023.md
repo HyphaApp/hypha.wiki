@@ -15,4 +15,4 @@ We are currently working on launching Wagtail 4.2
 
 🙌  All adopters can participate in the improvement to the platform we are creating together:
 
-[Public Roadmap](https://github.com/orgs/HyphaApp/projects/2/views/1) where we collect issues from adopters, implementers, and other contributors. We value your feedback. Please do not hesitate tosubmit a scoping review form [https://github.com/HyphaApp/hypha/issues/new?assignees=&labels=Type%3A+Scoping%2Cscoping&template=scoping_review_form.md&title=] or report a bug [https://github.com/HyphaAp
+[Public Roadmap](https://github.com/orgs/HyphaApp/projects/2/views/1) where we collect issues from adopters, implementers, and other contributors. We value your feedback. Please do not hesitate tosubmit a [scoping review form](https://github.com/HyphaApp/hypha/issues/new?assignees=&labels=Type%3A+Scoping%2Cscoping&template=scoping_review_form.md&title=) or [report a bug](https://github.com/HyphaAp)
