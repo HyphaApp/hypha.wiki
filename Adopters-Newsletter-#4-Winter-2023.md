@@ -1,6 +1,6 @@
 Note: if you wish to edit the page directly click 'edit' in the top right and add/remove details as you see fit. Be sure to add in brackets your github username, date and remove or add text.
 
-### Fund Fact
+### Fund Facts
 * We welcome Prototype Fund to the Hypha community! The Prototype Fund recently launched a new application using Hypha.
 * DFF is on their 5th grant cycle using Hypha 
 * Starting 2023 Adopters will convene quarterly. Our first call of 2023 was in February.
