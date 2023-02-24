@@ -1,15 +1,17 @@
 Note: if you wish to edit the page directly click 'edit' in the top right and add/remove details as you see fit. Be sure to add in brackets your github username, date and remove or add text.
 
 ### Fund Fact
-* Congratulations to ARDC on launching their [latest application round on Hypha!](https://twitter.com/OpenTechStrat/status/1549850655715622913)!
-* A big welcome to all new adopters that joined our calls this summer!
-* Onboarding new contributors, including a technical documentation writer
-* Launching invoicing and contracting features. Demos are avaiable.
+* We welcome Prototype Fund to the Hypha community! The Prototype Fund recently launched a new application using Hypha.
+* DFF is on their 5th grant cycle using Hypha 
+* Starting 2023 Adopters will convene quarterly. Our first call of 2023 was in February.
 
 ### Maintenance
 Updated WagTail and Python
 
 ### [Fresh Off the Release Notes ](https://github.com/HyphaApp/hypha/releases) 🗞️ 
+
+* 📧  Email digests. Users could now receive emails with real time updates from Hypha's activity feed.
+* 
 
 
 :world_map: Hypha has a [new roadmap](https://github.com/HyphaApp/hypha/wiki) with features and bug fixes we plan to work on until the end of 2022.
