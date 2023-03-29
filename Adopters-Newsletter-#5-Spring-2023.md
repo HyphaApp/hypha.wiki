@@ -1,4 +1,4 @@
-Welcome to the Adopters Newsletter Digest. This aims to be a quarterly compilation of whats happened in a broad sense on Hypha from multiple perspectives including technical, governance, community and discussions.
+Welcome to the Adopters Newsletter Digest. This aims to be a quarterly compilation of what happened in a broad sense on Hypha from multiple perspectives including technical, governance, community and discussions.
 
 The channels these digests aim to summarise include: our forum, our chat room channels and our GitHub activity. They will never contain non-open source and open information unfindable on open Hypha formats.
 
