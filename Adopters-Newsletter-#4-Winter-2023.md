@@ -15,6 +15,8 @@ We are currently working on launching Wagtail 4.2
 
 ### [Fresh Off the Release Notes ](https://github.com/HyphaApp/hypha/releases) 🗞️ 
 
+🎉 First major pull request from a contributor was accepted into the main branch. Thank you ARDC and Open Tech Strategies! 👏 
+
 📧  Email digests. Users could now receive emails with real time updates from Hypha's activity feed.
 
 🙌  All adopters can participate in the improvement to the platform we are creating together:
