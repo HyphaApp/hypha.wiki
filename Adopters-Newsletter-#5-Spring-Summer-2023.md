@@ -6,13 +6,26 @@ _Note: if you wish to edit the page directly click 'edit' in the top right and a
 
 ### Fund Facts
 
+We welcome [Urgent Action Fund - Asia & Pacific](https://uafanp.org/)to launch a pilot fund on Hypha 🎉 
 
-### Maintenance
+Hypha adopters Prototype Fund and OTF was on a funders panel at [FOSS Backstage](https://program.foss-backstage.de/fossback23/talk/3RDBUU/) in March 2023.
 
+### Security
+
+[Radically Open Security](https://www.radicallyopensecurity.com/) will complete their security audit of Hypha this September. Learn more about [Hypha's previous security audit ](https://www.opentech.fund/news/otf-conducts-security-audit-of-hypha/).
 
 ### [Fresh Off the Release Notes ](https://github.com/HyphaApp/hypha/releases) 🗞️ 
 
+Changes
+We are taking the first steps in removing the public site altogether.
 
+🚀 Features
+Remove public nav from login/register page and submission form (first step in removing public all together) (https://github.com/HyphaApp/hypha/pull/3432) @theskumar
+
+Add Organization Name Column (https://github.com/HyphaApp/hypha/pull/3295) @frankduncan
+
+📜 Documentation
+Use wagtailsiteupdate to set hosts and port (https://github.com/HyphaApp/hypha/pull/3482) @bickelj
 
 🙌  All adopters can participate in the improvement to the platform we are creating together:
 
