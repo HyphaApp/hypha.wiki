@@ -28,10 +28,6 @@ Add Organization Name Column (https://github.com/HyphaApp/hypha/pull/3295) @fran
 Use wagtailsiteupdate to set hosts and port (https://github.com/HyphaApp/hypha/pull/3482) @bickelj
 
 
-Sneak peak of new Project page (https://github.com/HyphaApp/hypha/assets/20019656/4cd3d091-4581-4d47-acef-a2e0b40e2142)
-
-
-
 🙌  All adopters can participate in the improvement to the platform we are creating together:
 
 [Public Roadmap](https://github.com/orgs/HyphaApp/projects/2/views/1) where we collect issues from adopters, implementers, and other contributors. We value your feedback. Please do not hesitate tosubmit a [scoping review form](https://github.com/HyphaApp/hypha/issues/new?assignees=&labels=Type%3A+Scoping%2Cscoping&template=scoping_review_form.md&title=) or [report a bug](https://github.com/HyphaAp)
