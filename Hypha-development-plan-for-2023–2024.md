@@ -2,7 +2,7 @@ The main areas of work are:
 
 * Long term maintenance. This is a permanent need to keep Hypha working and running securely.
 * Submission side where applications are received and evaluated.
-* Project side where contracts, invoices and reports are handels for approved application.
+* Project side where contracts, invoices and reports are processed for approved application.
 * Global functions like authentication, dashboard, tasks and notifications.
 * Bug fixes, this falls under each of the above areas but can also be viewed as its own area.
 * Hypha community. There are a number of organisations that use Hypha today. Some actively contribute new features as well as bug fixes.
@@ -36,7 +36,7 @@ We can count bug fixes under this area as well.
 
 ### Next up:
 
-* Rework the pages and tables that list funds/labs/rounds/submissions/reviews/determinations etc. This is the result of the UX research done via intervjues with PM:s as well as analytic data collected.
+* Rework the pages and tables that list funds/labs/rounds/submissions/reviews/determinations etc. This is the result of the UX research done via interviews with PM:s as well as analytic data collected.
 
 ### Future tasks ideas:
 
@@ -53,7 +53,7 @@ We can count bug fixes under this area as well.
 
 ### Soon to be deployed:
 
-* Revamped version of the projects, built according to OTF requirements. With the help of strategic settings we believe it is suitable for other organisations as well-
+* Revamped version of the projects, built according to OTF requirements. With the help of strategic settings we believe it is suitable for other organisations as well.
 
 ### Actively worked on:
 
@@ -61,7 +61,7 @@ We can count bug fixes under this area as well.
 
 ### Next up:
 
-* Rework the pages and tables that list projects/reports/invoices etc. This is the result of the UX research done via intervjues with PM:s as well as analytic data collected.
+* Rework the pages and tables that list projects/reports/invoices etc. This is the result of the UX research done via interviews with PM:s as well as analytic data collected.
 * When the new project features get used in production we expect a flow of bug reports and improvement requests.
 
 ### Future tasks ideas:
@@ -78,7 +78,7 @@ We can count bug fixes under this area as well.
 
 ### Actively worked on:
 
-* Implement a global task list that displays on each users dashbord informing them what tasks they need to do.
+* Implement a global task list that displays on each users dashboard informing them what tasks they need to do.
 
 ### Next up:
 
