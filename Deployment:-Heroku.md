@@ -1,6 +1,8 @@
 # Archived
 replaced by: 
-https://docs.hypha.app/deployment/heroku
+https://docs.hypha.app/setup/deployment/production/heroku/
+
+***
 
 ## DNS
 
