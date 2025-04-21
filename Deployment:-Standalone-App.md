@@ -1,3 +1,3 @@
 # Archived
-replaced by docs.hypha page: https://docs.hypha.app/administrators/deployment/stand-alone/
+replaced by docs.hypha page: https://docs.hypha.app/setup/deployment/production/stand-alone/
 
